@@ -1,6 +1,6 @@
 package javaDSA;
 import java.util.Scanner;
-public class Conditional1 {
+public class AgeClassifier {
 
     public static void main(String[] args) {
         // write a program to divide people in 3 age groups
